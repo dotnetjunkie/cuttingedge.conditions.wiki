@@ -303,25 +303,6 @@ Please note that this example expects the MyFileLoggingProvider to be placed in 
 
   <br>
 
-  <h2>More information<a name="More_information"></a></h2>
-For more information about CuttingEdge.Logging, please visit the following links: 
-
-  <ul>
-    <li><a href="http://logging.codeplex.com/documentation?referringTitle=Home">CuttingEdge.Logging documentation</a> </li>
-
-    <li><a href="http://logging.codeplex.com/wikipage?title=Configuration&referringTitle=Home">CuttingEdge.Logging configuration examples</a> </li>
-
-    <li><a href="http://logging.cuttingedge.it/ReferenceLibrary/">CuttingEdge.Logging Reference Library<span></span></a> </li>
-  </ul>
-For more information about the ASP.NET provider model, please visit the following links: 
-
-  <ul>
-    <li><a href="http://msdn.microsoft.com/en-us/library/aa479030.aspx">.ASP.NET 2.0 Provider Model: Introduction to the Provider Model<span></span></a> </li>
-
-    <li><a href="http://msdn.microsoft.com/en-us/asp.net/aa336558.aspx">.A Provider Toolkit<span></span></a> </li>
-  </ul>
-
-  <h2>This project is supported by:</h2>
-  <a href="http://www.ncover.com"><img title=NCover alt=NCover src="http://i3.codeplex.com/download?ProjectName=logging&DownloadId=98386"></a> <a href="http://www.ndepend.com"><img title=NDepend alt=NDepend src="http://i3.codeplex.com/download?ProjectName=logging&DownloadId=98388"></a></div>
+</div>
 
 <div></div></div><div class="ClearBoth"></div>
