@@ -1,10 +1,4 @@
-<div class="wikidoc"><h3>See also</h3>
-<div class=wikidoc>
-<ul>
-<li><a href="http://logging.codeplex.com/documentation">Design of CuttingEdge.Logging</a> </li>
-<li><a href="http://logging.codeplex.com/wikipage?title=Configuration&referringTitle=Documentation">CuttingEdge.Logging configuration examples</a> </li>
-</ul>
-</div>
+<div class="wikidoc">
 <h1>Using CuttingEdge.Logging with the Common.Logging fa&ccedil;ade</h1>
 <p>The <a href="http://netcommon.sourceforge.net/">Common.Logging</a> fa&ccedil;ade is an abstraction over logging frameworks. It allows you to select a specific logging implementation at runtime. Thus you can defer the decision what particular logging library to use until deployment. The download of the current CuttingEdge.Logging release contains an adapter for the Common.Logging interface and therefore allows users to abstract the use of CuttingEdge.Logging away. This allows users to use the simple configuration model of CuttingEdge.Logging, while being able to replace CuttingEdge.Logging easily with another logging framework when needed.</p>
 <p>The Common.Logging adapter for CuttingEdge.Logging also adds the notion of hierarchical loggers to CuttingEdge.Logging. This is a feature CuttingEdge.Logging doesn't support natively, because it is thought to be an advanced feature. Naming logging providers as namespaces (such as 'Company.Product.Layer'), will allow the adapter to resolve loggers in an hierarchical manner. This works, because users will typically create a Common.Logging logger based on the name of a type.</p>
@@ -21,9 +15,4 @@
 <li>The example shows that loggers are named by a namespace, which allows an hierarchical fallback model. For instance, logging information for the type &ldquo;Company.Product.Layer2.Internals&rdquo; will be send to the <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_WindowsEventLogLoggingProvider.htm">WindowsEventLogLoggginProvider</a> named &ldquo;Company.Product.Layer2&rdquo;. Logging information for the type &ldquo;Company.Product.Layer3.Helpers&rdquo; however, will be logged to the WindowsEventLogLoggginProvider named &ldquo;Company.Product&rdquo;, because there is no &ldquo;Company.Product.Layer3&rdquo; configured. </li>
 <li>The example shows how a <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_CompositeLoggingProvider.htm">CompositeLoggingProvider</a> can be used to forward logging information to multiple other providers that might have other filtering level for events defined. </li>
 </ul>
-<h2>More information</h2>
-<p>For more information about CuttingEdge.Logging, please visit the following links:</p>
-<ul>
-<li><a href="http://logging.codeplex.com/wikipage?title=Configuration&referringTitle=Documentation">CuttingEdge.Logging configuration examples</a> </li>
-<li><a href="http://logging.cuttingedge.it/ReferenceLibrary/">CuttingEdge.Logging Reference Library</a> </li>
-</ul></div><div class="ClearBoth"></div>
+</div><div class="ClearBoth"></div>
