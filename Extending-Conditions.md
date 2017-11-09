@@ -46,7 +46,7 @@ The new 'ExistsIn' validation method can be used as follows:
 void Method(int number)
 {
     Condition.Requires(number, "number")
-        .ExistsIn(new[]() { 1, 2, 9, 10 });
+        .ExistsIn(new[] { 1, 2, 9, 10 });
 }
 ```
 
